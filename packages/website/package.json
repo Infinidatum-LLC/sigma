@@ -25,7 +25,7 @@
     "@sigma/node-piechart": "*",
     "@sigma/utils": "*",
     "astro": "^5",
-    "astro-icon": "^1",
+    "astro-icon": "^1.2.0",
     "graphology": "^0.26.0",
     "graphology-communities-louvain": "^2.0.2",
     "graphology-components": "^1.5.4",
